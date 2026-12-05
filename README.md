@@ -1,3 +1,9 @@
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
+
+
 # Sales Data Cleaning
 
 مشروع لتنظيف وتحليل بيانات المبيعات باستخدام لغة Python ومكتبتي Pandas وNumPy، مع استخدام Jupyter Notebook لتنفيذ خطوات الفحص والتنظيف.
